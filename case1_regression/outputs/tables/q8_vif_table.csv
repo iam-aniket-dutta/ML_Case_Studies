@@ -1,0 +1,7 @@
+feature,VIF,verdict
+cgpa,1.0884781998200492,OK (<5)
+aptitude_score,1.0977291837252217,OK (<5)
+internships,1.00603594052167,OK (<5)
+certifications,1.0120134918088508,OK (<5)
+communication_score,1.0106857394196915,OK (<5)
+work_exp_months,1.0041072041244352,OK (<5)
